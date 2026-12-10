@@ -71,7 +71,7 @@
   <project path="packages/apps/DocumentsUI" name="OneirAeon/android_packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="oneiraeon" />
   <project path="packages/apps/FaceUnlock" name="crdroidandroid/android_packages_apps_FaceUnlock" remote="crdroid-gitlab" />
   <project path="packages/apps/GameSpace" name="crdroidandroid/android_packages_apps_GameSpace" remote="crdroid" />
-  <project path="packages/apps/Launcher3" name="crdroidandroid/android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio" remote="crdroid" />
+  <project path="packages/apps/Launcher3" name="OneirAeon/android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio" remote="oneiraeon" />
   <project path="packages/apps/LineageParts" name="crdroidandroid/android_packages_apps_LineageParts" remote="crdroid" />
   <project path="packages/apps/LMOFreeform" name="OneirAeon/android_packages_apps_LMOFreeform" remote="oneiraeon" />
   <project path="packages/apps/Matlog" name="crdroidandroid/android_packages_apps_Matlog" remote="crdroid" />
