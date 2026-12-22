@@ -111,6 +111,7 @@
   <project path="vendor/addons" name="OneirAeon/android_vendor_addons" remote="oneiraeon" />
   <project path="vendor/certification" name="crdroidandroid/android_vendor_certification" remote="crdroid" />
   <project path="vendor/crDroidOTA" name="crdroidandroid/android_vendor_crDroidOTA" remote="crdroid" />
+  <project path="vendor/gms" name="OneirAeon/android_vendor_gms" remote="oneiraeon" />
   <project path="vendor/lineage" name="OneirAeon/android_vendor_crdroid" remote="oneiraeon" />
   <project path="vendor/pixel-framework" name="crdroidandroid/android_vendor_pixel-framework" remote="crdroid" />
 </manifest>
