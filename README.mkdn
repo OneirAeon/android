@@ -108,8 +108,8 @@ This project builds directly on the hard work of upstream open-source Android RO
 - **[TheParasiteProject](https://github.com/TheParasiteProject)** — Hide developer status & Hide applist base implementation
 - **[PlayIntegrityFix (KOWX712)](https://github.com/KOWX712/PlayIntegrityFix)** — Native property virtualization adapted for Android 14
 - **[PocoF3Releases](https://github.com/PocoF3Releases)** — USB AIDL gadget proxy recovery after HAL restarts
-- **BiTGApps** — Prebuilt Android 14 **Omni** GApps payload (`BiTGApps-arm64-14.0.0-20260822-112657-OMNI.zip`)
-- **[NikGapps](https://nikgapps.com)** — Prebuilt Android 14 `GoogleSearch` (`Velvet` + `VelvetOverlay`, `2026-02-04`) for Circle to Search
+- **BiTGApps** — Prebuilt Android 14 **Omni** GApps payload
+- **[NikGapps](https://nikgapps.com)** — Prebuilt Android 14 `GoogleSearch` (`Velvet` + `VelvetOverlay`) for Circle to Search
 
 ### Developers & Contributors
 - **Pranav Vashi**, **Adithya R**, **rmp22**, **Saikrishna1504**, **minaripenguin**, **someone5678**, **Richard Raya**, **LibXZR**, **ezio84**, **Piotr Wilczyński**, **Luca Stefani**, **johnmart19**, **Govind R Sekhar**, **Juhyung Park**, **Jiakai Zhang**, **Nicolas Geoffray**, **Bin Zhai**, **Songyue Han**, **zhengchuanlong**, **jiayongqiang**, **liujinyu**, **shijun tang**, **song tang**, **wenbo wang**, **xingyun.wang** — Individual features, ports, and fixes preserved with original authorship
