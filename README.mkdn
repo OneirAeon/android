@@ -85,7 +85,7 @@ repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 # Vanilla build (default)
 brunch <devicecodename>
 
-# GApps build (BiTGApps Omni + Velvet for Circle to Search)
+# GApps build
 WITH_GMS=true brunch <devicecodename>
 ```
 
